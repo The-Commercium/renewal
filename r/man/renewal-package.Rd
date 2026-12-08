@@ -20,11 +20,11 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: Haluk Demirhan \email{support@thecommercium.com}
+\strong{Maintainer}: Omer Haluk Demirhan \email{hlk01dn@gmail.com} (\href{https://orcid.org/0009-0006-6188-8682}{ORCID})
 
 Authors:
 \itemize{
-  \item Haluk Demirhan \email{support@thecommercium.com}
+  \item Omer Haluk Demirhan \email{hlk01dn@gmail.com} (\href{https://orcid.org/0009-0006-6188-8682}{ORCID})
 }
 
 Other contributors:

@@ -18,3 +18,7 @@ A data frame with `parameter`, `estimate`, `lower`, `upper` (log-scale Wald
 \description{
 Parameter estimates with intervals
 }
+\examples{
+fit <- fit_sbg(alive = c(1000, 631, 468, 382, 326, 289, 262, 241))
+parameters(fit)
+}

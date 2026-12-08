@@ -2,7 +2,8 @@ Package: renewal
 Title: Retention, Lifetime and Conversion Statistics for Subscriptions
 Version: 0.1.0
 Authors@R: c(
-    person("Haluk", "Demirhan", email = "support@thecommercium.com", role = c("aut", "cre")),
+    person("Omer Haluk", "Demirhan", email = "hlk01dn@gmail.com", role = c("aut", "cre"),
+           comment = c(ORCID = "0009-0006-6188-8682")),
     person("Commercium Limited", role = c("cph", "fnd")))
 Description: Statistics for subscription products with small samples. Fits the
     shifted beta-geometric model of Fader and Hardie (2007) <doi:10.1002/dir.20074> and the

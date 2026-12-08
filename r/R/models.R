@@ -273,6 +273,10 @@ expected_lifetime <- function(fit, level = 0.95) {
 #' @param periods Number of renewals to project.
 #' @return `median_lifetime()`: the smallest `t` with S(t) <= 0.5. `expected_cohort()`: expected
 #'   number still subscribed after 0, 1, ..., `periods` renewals.
+#' @examples
+#' fit <- fit_sbg(alive = c(1000, 631, 468, 382, 326, 289, 262, 241))
+#' median_lifetime(fit)
+#' expected_cohort(fit, start = 500, periods = 5)
 #' @export
 median_lifetime <- function(fit) {
   p <- fit_par(fit, fit$x)
@@ -356,6 +360,9 @@ nobs.renewal_fit <- function(object, ...) object$n
 #' @param level Interval level.
 #' @return A data frame with `parameter`, `estimate`, `lower`, `upper` (log-scale Wald
 #'   intervals).
+#' @examples
+#' fit <- fit_sbg(alive = c(1000, 631, 468, 382, 326, 289, 262, 241))
+#' parameters(fit)
 #' @export
 parameters <- function(fit, level = 0.95) {
   nm <- c("alpha", "beta", "c")[seq_along(fit$x)]

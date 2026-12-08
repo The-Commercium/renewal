@@ -23,3 +23,8 @@ expected_cohort(fit, start, periods)
 \description{
 Median lifetime and expected cohort size
 }
+\examples{
+fit <- fit_sbg(alive = c(1000, 631, 468, 382, 326, 289, 262, 241))
+median_lifetime(fit)
+expected_cohort(fit, start = 500, periods = 5)
+}

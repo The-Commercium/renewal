@@ -1,3 +1,10 @@
+## Resubmission
+
+This is a resubmission. In this version I have:
+
+* Put the software names 'Python' and 'TypeScript' in single quotes in the
+  Description field of DESCRIPTION, as requested.
+
 ## New submission
 
 This is the first submission of renewal.
